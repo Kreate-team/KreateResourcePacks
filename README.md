@@ -5,4 +5,6 @@
 
 - Источник: `nylium-stone-sounds/`, готовый пак: `nylium-stone-sounds.zip`.
 - Звуки нароста в игре общие у багрового и искажённого (warped) нароста, поэтому ресурспаком меняются оба.
+- Для мода Presence Footsteps (свои звуки шагов) в паке есть `assets/presencefootsteps/config/blockmap.json`:
+  багровый нарост звучит как незерские кирпичи (`brickstone`), только багровый.
 - Раздаётся вторым паком через KreateEngine (`client-mod.packs` в `plugins/KreateEngine/config.yml`), пока только на тестовом сервере.
